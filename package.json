@@ -40,11 +40,11 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@actions/artifact": "^0.6.1",
-    "@actions/cache": "^1.0.8",
-    "@actions/core": "^1.6.0",
+    "@actions/cache": "^6.3.0",
+    "@actions/core": "^1.11.1",
     "@actions/exec": "^1.1.0",
-    "@actions/github": "^5.0.0",
-    "@octokit/rest": "^18.12.0",
+    "@actions/github": "^9.1.1",
+    "@octokit/rest": "^22.0.1",
     "@types/sarif": "^2.1.4"
   },
   "devDependencies": {
@@ -54,8 +54,8 @@
     "eslint": "^8.5.0",
     "eslint-plugin-github": "^4.3.5",
     "eslint-plugin-jest": "^25.3.0",
-    "jest": "^27.4.5",
-    "js-yaml": "^4.1.0",
+    "jest": "^30.5.2",
+    "js-yaml": "^4.3.3",
     "prettier": "2.5.1",
     "ts-jest": "^27.1.2",
     "typescript": "^4.5.4"
